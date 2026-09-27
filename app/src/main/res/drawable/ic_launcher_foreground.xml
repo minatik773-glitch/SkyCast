@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Sun Behind Cloud -->
+        <!-- Center sun disk at (62, 42) r=14 -->
+        <path
+            android:pathData="M 62,42 m -13,0 a 13,13 0 1,0 26,0 a 13,13 0 1,0 -26,0">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="49"
+                    android:startY="29"
+                    android:endX="75"
+                    android:endY="55"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#FFF176" />
+                    <item android:offset="1.0" android:color="#FFA000" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Sun Rays -->
+        <path
+            android:fillColor="#FFD54F"
+            android:pathData="M60,24 h4 v4 h-4 z
+                              M74,28 l3,-3 3,3 -3,3 z
+                              M78,40 h4 v4 h-4 z
+                              M46,28 l-3,-3 -3,3 3,3 z" />
+
+        <!-- Weather Cloud Silhouette -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M67,52
+                              c-0.6,-8 -7.3,-14.2 -15.4,-14.2
+                              c-6.8,0 -12.7,4.3 -14.8,10.4
+                              c-1.3,-0.5 -2.7,-0.8 -4.2,-0.8
+                              c-6.4,0 -11.6,5.2 -11.6,11.6
+                              c0,6.4 5.2,11.6 11.6,11.6
+                              h34.4
+                              c6.4,0 11.6,-5.2 11.6,-11.6
+                              c0,-5.8 -4.3,-10.6 -9.8,-11.4
+                              z" />
+
+        <!-- Subtle Cloud Highlight & Depth -->
+        <path
+            android:pathData="M32.6,59
+                              c0,-5.2 4.2,-9.5 9.4,-9.5
+                              c1.2,0 2.4,0.2 3.4,0.7
+                              c2.2,-5.2 7.4,-8.8 13.4,-8.8
+                              c6.8,0 12.5,4.7 13.9,11.1
+                              c-1.3,-0.5 -2.8,-0.8 -4.3,-0.8
+                              c-6,0 -11.1,4.2 -12.3,9.8
+                              c-1.8,-1.5 -4.2,-2.5 -6.7,-2.5
+                              z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="32"
+                    android:startY="41"
+                    android:endX="70"
+                    android:endY="60"
+                    android:type="linear">
+                    <item android:offset="0.0" android:color="#E1F5FE" />
+                    <item android:offset="1.0" android:color="#B3E5FC" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Raindrops -->
+        <path
+            android:fillColor="#81D4FA"
+            android:pathData="M42,75 c-1.5,1.5 -1.5,3.9 0,5.4 c1.5,1.5 3.9,1.5 5.4,0 c1.5,-1.5 1.5,-3.9 0,-5.4 L44.7,72.3 Z
+                              M56,77 c-1.2,1.2 -1.2,3.1 0,4.2 c1.2,1.2 3.1,1.2 4.2,0 c1.2,-1.2 1.2,-3.1 0,-4.2 L58.1,74.9 Z" />
+    </group>
+</vector>

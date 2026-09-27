@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast",
+  "description": "A beautiful, modern weather forecast app with real-time conditions, hourly and 7-day forecasts, severe weather alerts, and saved locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
